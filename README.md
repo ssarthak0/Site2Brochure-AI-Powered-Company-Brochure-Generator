@@ -22,8 +22,8 @@ This project scrapes a URL, extracts the main page text, and sends it to **Googl
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/site2brochure.git
-   cd site2brochure
+   git clone https://github.com/YOUR_USERNAME/Site2Brochure-AI-Powered-Company-Brochure-Generator.git
+   cd Site2Brochure-AI-Powered-Company-Brochure-Generator
    ```
 
 2. **Install dependencies**
